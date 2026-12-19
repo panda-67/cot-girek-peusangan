@@ -1,0 +1,63 @@
+{
+  "project": {
+    "name": "POCUT",
+    "full_name": "POCUT - Landscape Connectivity and Corridor Assessment",
+    "description": "Elephant landscape connectivity and potential corridor assessment using Circuit Theory.",
+    "region": "Aceh Utara, Aceh, Indonesia"
+  },
+  "gee": {
+    "project_id": "ee-ra-kun"
+  },
+  "spatial": {
+    "crs": "EPSG:32647",
+    "crs_name": "WGS 84 / UTM Zone 47N",
+    "linear_unit": "meter",
+    "resolution": null,
+    "nodata": -9999
+  },
+  "scenarios": {
+    "west": {
+      "name": "West Connectivity",
+      "locations": [
+        "Alue Dua",
+        "Blangrakal"
+      ]
+    },
+    "east": {
+      "name": "East Connectivity",
+      "locations": [
+        "Alue Dua",
+        "Cot Girek"
+      ]
+    }
+  },
+  "predictors": {
+    "terrain": [
+      "elevation",
+      "slope",
+      "aspect_sin",
+      "aspect_cos"
+    ],
+    "landcover": [
+      "landcover"
+    ],
+    "hydrological": [
+      "distance_to_water"
+    ]
+  },
+  "water_features": {
+    "include_all_identified_potential_sources": true,
+    "exclude": [
+      "reservoir"
+    ]
+  },
+  "movement_data": {
+    "type": "spatial_coordinates",
+    "temporal_sequence_available": false,
+    "spatial_pattern": "west_to_east_with_lateral_dispersion",
+    "role": [
+      "movement_evidence",
+      "corridor_evaluation"
+    ]
+  }
+}

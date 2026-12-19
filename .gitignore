@@ -1,0 +1,115 @@
+# ==========================================
+# Python
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+.eggs/
+wheels/
+pip-wheel-metadata/
+
+# ==========================================
+# Python environments
+# ==========================================
+.venv/
+venv/
+env/
+ENV/
+
+# ==========================================
+# Testing and linting
+# ==========================================
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.pyright/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# ==========================================
+# IDE and editors
+# ==========================================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ==========================================
+# Operating system
+# ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# Environment variables and secrets
+# ==========================================
+.env
+.env.*
+!.env.example
+
+credentials/
+secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Google Earth Engine credentials
+*service-account*.json
+*private-key*.json
+
+# ==========================================
+# Logs
+# ==========================================
+logs/*
+!logs/.gitkeep
+*.log
+
+# ==========================================
+# Research datasets
+# ==========================================
+data/raw/*
+!data/raw/.gitkeep
+
+data/interim/*
+!data/interim/.gitkeep
+
+data/processed/*
+!data/processed/.gitkeep
+
+# ==========================================
+# Generated analysis outputs
+# ==========================================
+data/outputs/*
+!data/outputs/.gitkeep
+
+# ==========================================
+# Geospatial temporary files
+# ==========================================
+*.aux.xml
+*.ovr
+*.vrt~
+*.tif.aux.xml
+*.gpkg-wal
+*.gpkg-shm
+*.qmd
+
+# ==========================================
+# Jupyter
+# ==========================================
+.ipynb_checkpoints/
+
+# ==========================================
+# Temporary files
+# ==========================================
+*.tmp
+*.bak
+*.temp

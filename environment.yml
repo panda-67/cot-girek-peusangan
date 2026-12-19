@@ -1,0 +1,39 @@
+name: pocut
+
+channels:
+  - conda-forge
+
+dependencies:
+  # Python
+  - python=3.13
+
+  # Geospatial raster
+  - rasterio
+  - rioxarray
+  - xarray
+
+  # Geospatial vector
+  - geopandas
+  - pyogrio
+  - shapely
+  - pyproj
+
+  # Scientific computing
+  - numpy
+  - scipy
+  - pandas
+
+  # Visualization
+  - matplotlib
+
+  # Google Earth Engine
+  - earthengine-api
+
+  # Development and testing
+  - pytest
+  - pytest-cov
+  - ruff
+  - pyright
+
+  # Package management
+  - pip
