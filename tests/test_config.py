@@ -26,6 +26,20 @@ def test_invalid_crs(tmp_path):
     config = {
         "project": {},
         "gee": {},
+        "dem": {
+            "primary": {
+                "name": "DEMNAS",
+                "provider": "mnanda",
+                "asset_id": "users/nandadata02/DEMNAS-ACEH",
+            },
+            "fallback": {
+                "name": "Copernicus DEM GLO-30",
+                "provider": "Copernicus",
+                "asset_id": "COPERNICUS/DEM/GLO30",
+                "band": "DEM",
+            },
+            "fallback_enabled": True,
+        },
         "spatial": {
             "crs": "EPSG:4326",
             "resolution": None,

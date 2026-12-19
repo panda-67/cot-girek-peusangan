@@ -10,6 +10,7 @@ class ProjectConfig:
     REQUIRED_SECTIONS: ClassVar[tuple[str, ...]] = (
         "project",
         "gee",
+        "dem",
         "spatial",
         "scenarios",
         "predictors",
@@ -82,6 +83,10 @@ class ProjectConfig:
     @property
     def gee(self) -> dict[str, Any]:
         return self._config["gee"]
+
+    @property
+    def dem(self) -> dict[str, Any]:
+        return self._config["dem"]
 
     @property
     def spatial(self) -> dict[str, Any]:
