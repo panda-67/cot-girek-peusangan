@@ -11,6 +11,7 @@ class ProjectConfig:
         "project",
         "gee",
         "dem",
+        "landcover",
         "spatial",
         "scenarios",
         "predictors",
@@ -87,6 +88,10 @@ class ProjectConfig:
     @property
     def dem(self) -> dict[str, Any]:
         return self._config["dem"]
+
+    @property
+    def landcover(self) -> dict[str, Any]:
+        return self._config["landcover"]
 
     @property
     def spatial(self) -> dict[str, Any]:

@@ -74,5 +74,15 @@
       "band": "DEM"
     },
     "fallback_enabled": true
+  },
+  "landcover": {
+    "name": "Esri 10m Annual Land Cover",
+    "provider": "Esri / Impact Observatory",
+    "catalog_provider": "Awesome GEE Community Catalog",
+    "asset_id": "projects/sat-io/open-datasets/landcover/ESRI_Global-LULC_10m_TS",
+    "year": 2025,
+    "band": "b1",
+    "cloud_class": 10,
+    "output_name": "landcover_esri_2025.tif"
   }
 }
