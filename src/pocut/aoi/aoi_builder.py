@@ -307,10 +307,10 @@ class AOIBuilder:
         boundaries = self.load_boundaries()
         points = self.load_elephant_points()
 
-        regional = self.build_regional_aoi(boundaries)
+        self.build_regional_aoi(boundaries)
         hull = self.build_convex_hull(points)
         buffered = self.build_buffered_aoi(hull)
-        clipped = self.build_clipped_aoi()
+        self.build_clipped_aoi()
 
         validation = self.validate_aoi(buffered, points)
         outputs = self.save_outputs()

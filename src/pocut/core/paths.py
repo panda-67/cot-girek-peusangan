@@ -9,6 +9,7 @@ class PathManager:
 
     DIRECTORY_MAP: ClassVar[dict[str, str]] = {
         "raw": "data/raw",
+        "raw_dem": "data/raw/dem",
         "raw_movement": "data/raw/movement",
         "raw_boundaries": "data/raw/boundaries",
         "raw_water": "data/raw/water",

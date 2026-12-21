@@ -75,10 +75,15 @@ class VectorValidator:
 
         bounds_array = gdf.total_bounds
 
-        bounds = None
-        if len(bounds_array) == 4 and np.isfinite(bounds_array).all():
-            bounds = tuple(float(value) for value in bounds_array)
+        bounds: tuple[float, float, float, float] | None = None
 
+        if len(bounds_array) == 4 and np.isfinite(bounds_array).all():
+            bounds = (
+                float(bounds_array[0]),
+                float(bounds_array[1]),
+                float(bounds_array[2]),
+                float(bounds_array[3]),
+            )
         metadata = VectorMetadata(
             path=vector_path,
             crs=crs,

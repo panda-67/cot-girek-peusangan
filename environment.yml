@@ -29,6 +29,11 @@ dependencies:
   # Google Earth Engine
   - earthengine-api
 
+  # Google OAuth and Drive API
+  - google-auth
+  - google-auth-oauthlib
+  - google-api-python-client
+
   # Development and testing
   - pytest
   - pytest-cov

@@ -12,7 +12,7 @@
     "crs": "EPSG:32647",
     "crs_name": "WGS 84 / UTM Zone 47N",
     "linear_unit": "meter",
-    "resolution": null,
+    "resolution": 10,
     "nodata": -9999
   },
   "scenarios": {
@@ -64,12 +64,13 @@
     "primary": {
       "name": "DEMNAS",
       "provider": "mnanda",
-      "asset_id": "users/nandadata02/DEMNAS-ACEH"
+      "asset_id": "users/nandadata02/DEMNAS-ACEH",
+      "band": "b1"
     },
     "fallback": {
       "name": "Copernicus DEM GLO-30",
       "provider": "Copernicus",
-      "asset_id": "COPERNICUS/DEM/GLO30",
+      "asset_id": "COPERNICUS/DEM/GLO30_2024_1",
       "band": "DEM"
     },
     "fallback_enabled": true

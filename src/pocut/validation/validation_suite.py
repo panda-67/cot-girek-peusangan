@@ -1,4 +1,5 @@
 import json
+from collections.abc import Sequence
 from dataclasses import asdict, dataclass, field
 from datetime import UTC, datetime
 from pathlib import Path
@@ -151,7 +152,7 @@ class ValidationSuite:
 
     def validate_many(
         self,
-        paths: list[Path | str],
+        paths: Sequence[Path | str],
     ) -> list[DatasetValidation]:
         """Validate multiple datasets."""
 

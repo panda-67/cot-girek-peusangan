@@ -44,8 +44,10 @@ class AdministrativeBoundaryAcquisition:
         if self._collection is not None:
             return self._collection
 
-        self._ee = self.gee_initializer.initialize()
-        self._collection = self._ee.FeatureCollection(self.DATASET_ID)
+        ee = self.gee_initializer.initialize()
+
+        self._ee = ee
+        self._collection = ee.FeatureCollection(self.DATASET_ID)
 
         return self._collection
 
@@ -58,9 +60,13 @@ class AdministrativeBoundaryAcquisition:
             )
 
         collection = self._get_collection()
+        ee = self._ee
+
+        if ee is None:
+            raise RuntimeError("Earth Engine initialization failed.")
 
         selected = collection.filter(
-            self._ee.Filter.eq(
+            ee.Filter.eq(
                 self.FILTER_PROPERTY,
                 self.REGIONS[region_name],
             )

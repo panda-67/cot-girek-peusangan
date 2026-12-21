@@ -58,13 +58,25 @@ class RasterValidator:
 
         try:
             with rasterio.open(path) as dataset:
+                resolution = dataset.res
+
+                if len(resolution) != 2:
+                    raise ValueError(
+                        "Raster resolution must contain exactly two values."
+                    )
+
+                validated_resolution: tuple[float, float] = (
+                    float(resolution[0]),
+                    float(resolution[1]),
+                )
+
                 metadata = RasterMetadata(
                     path=str(path),
                     crs=dataset.crs.to_string() if dataset.crs else None,
                     width=dataset.width,
                     height=dataset.height,
                     band_count=dataset.count,
-                    resolution=tuple(abs(float(value)) for value in dataset.res),
+                    resolution=validated_resolution,
                     transform=tuple(float(value) for value in dataset.transform),
                     bounds=(
                         float(dataset.bounds.left),
