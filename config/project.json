@@ -49,6 +49,36 @@
     "include_all_identified_potential_sources": true,
     "exclude": [
       "reservoir"
+    ],
+    "sources": {
+      "big_aceh05": {
+        "enabled": true,
+        "name": "RBI 1:25.000 ACEH05",
+        "provider": "Badan Informasi Geospasial",
+        "source_type": "arcgis_feature_service",
+        "service_url": "https://geoservices.big.go.id/rbi/rest/services/HIDROGRAFI/RBI_2014_25K_ACEH05_HIDROGRAFI/MapServer",
+        "layers": {
+          "water_points": 0,
+          "water_lines": 1
+        }
+      },
+      "big_aceh07": {
+        "enabled": true,
+        "name": "RBI 1:25.000 ACEH07",
+        "provider": "Badan Informasi Geospasial",
+        "source_type": "arcgis_feature_service",
+        "service_url": "https://geoservices.big.go.id/rbi/rest/services/HIDROGRAFI/RBI_2014_25K_ACEH07_HIDROGRAFI/MapServer",
+        "layers": {
+          "water_lines": 0
+        }
+      }
+    },
+    "analysis_categories": [
+      "60101",
+      "60104",
+      "60108",
+      "60110",
+      "60114"
     ]
   },
   "movement_data": {

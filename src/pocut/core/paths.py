@@ -13,6 +13,7 @@ class PathManager:
         "raw_movement": "data/raw/movement",
         "raw_boundaries": "data/raw/boundaries",
         "raw_water": "data/raw/water",
+        "processed_water": "data/processed/water",
         "interim": "data/interim",
         "processed": "data/processed",
         "predictors": "data/processed/predictors",

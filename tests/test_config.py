@@ -40,6 +40,7 @@ def test_invalid_crs(tmp_path):
             },
             "fallback_enabled": True,
         },
+        "landcover": {},
         "spatial": {
             "crs": "EPSG:4326",
             "resolution": None,
